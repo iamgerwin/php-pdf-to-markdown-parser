@@ -1,0 +1,59 @@
+{
+    "name": "iamgerwin/php-pdf-to-markdown-parser",
+    "description": "A lightweight PHP library to convert PDF documents into clean, structured Markdown. Supports text extraction, headings, lists, tables, diagrams and code blocks for easier content reuse and publishing.",
+    "keywords": [
+        "pdf",
+        "markdown",
+        "parser",
+        "converter",
+        "pdf-to-markdown",
+        "mermaid",
+        "diagrams",
+        "tables"
+    ],
+    "homepage": "https://github.com/iamgerwin/php-pdf-to-markdown-parser",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "iamgerwin",
+            "email": "iamgerwin@live.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "smalot/pdfparser": "^2.9"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.13",
+        "mockery/mockery": "^1.6",
+        "pestphp/pest": "^2.34",
+        "phpstan/phpstan": "^1.10",
+        "symfony/var-dumper": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Iamgerwin\\PdfToMarkdownParser\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Iamgerwin\\PdfToMarkdownParser\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "format": "vendor/bin/pint",
+        "analyse": "vendor/bin/phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
